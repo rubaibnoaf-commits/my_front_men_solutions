@@ -1,0 +1,45 @@
+body{
+    display: flex;
+    justify-content : center;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    background-color:  hsl(215, 40%, 82%);
+    margin: 0;
+    font-family: 'Outfit', sans-serif;
+}
+
+ /* mobile */
+
+@media (max-width: 768px) {
+
+    .card{
+   width: 90%;
+   max-width: 375px;
+   margin: auto;
+    }
+    
+}
+
+p{
+    color: hsl(217, 45%, 22%);
+    font-size: 15px;
+}
+
+img{
+   border-radius: 10px;
+   max-width: 100%;
+   height: auto;
+   display: block;
+   margin-bottom: 20px;
+}
+
+.card{
+    background-color: hsl(0, 0%, 100%);
+    padding: 16px;
+    text-align: center;
+    border-radius: 20px;
+    width: 220px; 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+   
+}
